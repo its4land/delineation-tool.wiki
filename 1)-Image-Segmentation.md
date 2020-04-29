@@ -49,7 +49,7 @@ After applying MGC image segmentation, we convert the MCG raster to vector lines
     <p> <img src="https://user-images.githubusercontent.com/28596024/60793718-8ca7f900-a168-11e9-942f-4f71b6c5115f.png"   title="Downloaded MCG files" width="500">
             
 ## <a name="Prepare-input"></a>2. Prepare input orthoimage
-Depending on the memory capacity of your computer, you might have to clip your RGB orthoimage **raster** (`.tif`) into tiles that do not exceed 10,000 x 10,000 pixels. The tiles must be quadratic. 
+Depending on the memory capacity of your computer, you might have to clip your RGB orthoimage **raster** (`.tif`) into tiles that do not exceed 10,000 x 10,000 pixels. The tiles must be quadratic and in .tif  8bit integer format.
 * Clip orthoimage into quadratic tiles of max. 10,000 x 10,000 pixels
     * Open your orthoimage in QGIS
     * Right click your orthoimage | `Export` | `Save As...` | Enable `Create VRT` | Define a file name with `...` | Set VRT Tiles `max columns` and `max rows` to `10000 ` or lower | Click `OK`
